@@ -1,0 +1,32 @@
+{
+  "snapshot_version": 1,
+  "approved": true,
+  "approved_at": "2026-08-12T09:00:00Z",
+  "profile": {
+    "name": {
+      "en": "Example Candidate",
+      "ru": "Пример Кандидата"
+    },
+    "headline": {
+      "en": "AI operations specialist",
+      "ru": "Специалист по AI-операциям"
+    },
+    "summary": {
+      "en": "A short approved professional summary.",
+      "ru": "Краткое подтверждённое профессиональное описание."
+    },
+    "email": "candidate@example.test",
+    "skills": [
+      {
+        "en": "Workflow automation",
+        "ru": "Автоматизация процессов"
+      }
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/example"
+      }
+    ]
+  }
+}
